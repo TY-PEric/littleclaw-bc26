@@ -1,0 +1,67 @@
+# map size terrain [tags]   (2026-12-22, v23; used by arena.py draw ... small)
+#   size: S area <= 1000 tiles (20x20 .. 31x31), M <= 2100 (up to 45x45), L above (up to 60x60)
+#   terrain: open / wall (maze) / dig, as in maptype.txt
+#   cat: a cat patrol route passes within 6 tiles (Chebyshev) of a king start; covers all 8 maps where v22 kings lost 100+ HP to cats
+#   duel: the two kings start within 8 tiles of each other
+5t4rv4t10n_1337          S dig  
+AceOfSpades              L open 
+arrows                   S wall 
+attack_on_cat            L wall cat
+averyfineline            S open 
+averystrangespace        L wall 
+bed                      S wall cat
+canyoudig                S dig  cat
+cheesebottles            M wall 
+cheesefarm               S dig  cat
+cheeseguardians          L open 
+clockwisdom              L wall 
+closeup                  S dig  cat
+clouds                   L open 
+corridorofdoomanddespair M open 
+DefaultLarge             L open cat
+DefaultMedium            M open 
+DefaultSmall             S open 
+diamond                  M wall 
+dirtfulcat               S open cat
+dirtpassageway           L dig  
+EscapeTheNight           L dig  
+evileye                  S open 
+Excavation               M dig  
+externalsustenance       M dig  cat
+FreeTheCheese            L dig  
+fullofsecrets            M dig  
+groveisbeingdesecrated   L open cat
+hatefullattice           M open 
+Hike                     M dig  
+jail                     L open 
+keepout                  L open 
+knifefight               M dig  duel
+Meow                     M open 
+mercifullattice          M wall 
+mincemeat                S dig  
+minimaze                 M wall 
+Nofreecheese             L open 
+peaceinourtime           M wall cat
+pipes                    M dig  
+popthecork               M open cat
+rift                     M wall 
+rose                     M wall 
+safelycontained          L open 
+sittingducks             M open cat
+starvation               S open 
+Stash                    S dig  
+streetsofnewyork         L dig  
+sunandmoon               L open cat
+TheHeist                 L wall 
+thunderdome              M open duel
+tiny                     S open duel
+toomuchcheese            S open cat
+trapped                  L dig  
+ultimatestarvation       L open 
+uneasy_alliance          S open cat duel
+uneruesansfin            L wall 
+wallsofparadis           L open 
+whatsthecatdoin          M wall 
+where_are_you            L wall 
+whereisthecheese         S dig  
+ZeroDay                  M open 

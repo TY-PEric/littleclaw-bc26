@@ -1,0 +1,87 @@
+f62 vs awubot 2026-12-25 (UTC), test PC, fast engine ON, 8 games at once, 124 games, sm17 batch 18.9 min, v221 batch 18.8 min, games with no winner 0, exceptions from our code 0
+source md5: sm17 7b919813a32f1ae3e44af13f1bc7e015 (checked on the test PC); v221 is the littleclaw_v221c package already there; set f62 a38fc9cd3e2d410b00b147ec1c82a399
+wins vs awubot: sm17 7/62 | v221 7/62
+the opponent's own code raised AssertionErrors in 8 games of the sm17 batch (12) and 13 games of the v221 batch (17); its games still finished
+
+== arena.py compare f62awu_sm17 f62awu_v221
+  open  f62awu_sm17 4/28   f62awu_v221 3/28
+  wall  f62awu_sm17 3/16   f62awu_v221 3/16
+  dig   f62awu_sm17 0/18   f62awu_v221 1/18
+total  f62awu_sm17 7/62   f62awu_v221 7/62   (same winner and round in 3 of 62 games)
+  GAIN TheHeist                   A  f62awu_sm17: r2000 pts   f62awu_v221: r296 pts
+  GAIN cheesebottles              B  f62awu_sm17: r2000 pts   f62awu_v221: r2000 pts
+  GAIN jail                       B  f62awu_sm17: r756 kill   f62awu_v221: r375 kill
+  GAIN popthecork                 A  f62awu_sm17: r465 kill   f62awu_v221: r529 kill
+  GAIN wallsofparadis             B  f62awu_sm17: r968 kill   f62awu_v221: r1045 kill
+  LOSS Hike                       B  f62awu_sm17: r455 kill   f62awu_v221: r664 kill
+  LOSS groveisbeingdesecrated     A  f62awu_sm17: r942 kill   f62awu_v221: r267 pts
+  LOSS peaceinourtime             A  f62awu_sm17: r498 pts   f62awu_v221: r2000 pts
+  LOSS rose                       A  f62awu_sm17: r2000 pts   f62awu_v221: r2000 pts
+  LOSS uneasy_alliance            B  f62awu_sm17: r556 kill   f62awu_v221: r437 kill
+flips 10: +5 -5, net +0, sign test p = 1.00
+verdict: NOISE. With 10 flips the net has to reach +-8 to count.
+
+== each game (W or L, round)
+map, our side: sm17 v221
+5t4rv4t10n_1337          B  L161   L132  
+AceOfSpades              B  L306   L294  
+arrows                   A  L295   L286  
+attack_on_cat            B  W436   W476  
+averyfineline            A  L120   L105  
+averystrangespace        B  L2000  L1718 
+bed                      A  L192   L216  
+canyoudig                A  L192   L193  
+cheesebottles            B  W2000  L2000 
+cheesefarm               B  L413   L430  
+cheeseguardians          A  L680   L1660 
+clockwisdom              B  L2000  L619  
+closeup                  A  L575   L501  
+clouds                   B  L738   L681  
+corridorofdoomanddespair B  L303   L440  
+DefaultLarge             A  L338   L393  
+DefaultMedium            B  L227   L168  
+DefaultSmall             B  L115   L115  
+diamond                  A  L1182  L1332 
+dirtfulcat               B  L303   L111  
+dirtpassageway           B  L253   L497  
+EscapeTheNight           A  L631   L1129 
+evileye                  A  L188   L167  
+Excavation               B  L225   L237  
+externalsustenance       B  L145   L171  
+FreeTheCheese            A  L1832  L2000 
+fullofsecrets            A  L1795  L2000 
+groveisbeingdesecrated   A  L942   W267  
+hatefullattice           B  L857   L1544 
+Hike                     B  L455   W664  
+jail                     B  W756   L375  
+keepout                  A  L1696  L2000 
+knifefight               B  L22    L44   
+Meow                     A  L377   L347  
+mercifullattice          A  L703   L1152 
+mincemeat                A  L434   L241  
+minimaze                 B  L1284  L2000 
+Nofreecheese             A  L404   L442  
+peaceinourtime           A  L498   W2000 
+pipes                    A  L1631  L2000 
+popthecork               A  W465   L529  
+rift                     B  L2000  L2000 
+rose                     A  L2000  W2000 
+safelycontained          A  L828   L1074 
+sittingducks             B  L926   L1262 
+starvation               A  L258   L238  
+Stash                    B  L618   L780  
+streetsofnewyork         A  L430   L376  
+sunandmoon               A  W137   W261  
+TheHeist                 A  W2000  L296  
+thunderdome              A  L91    L30   
+tiny                     A  L85    L121  
+toomuchcheese            A  L830   L316  
+trapped                  A  L383   L451  
+ultimatestarvation       B  L191   L209  
+uneasy_alliance          B  L556   W437  
+uneruesansfin            B  L2000  L1989 
+wallsofparadis           B  W968   L1045 
+whatsthecatdoin          B  L274   L599  
+where_are_you            B  L2000  L2000 
+whereisthecheese         B  L256   L219  
+ZeroDay                  B  L831   L661  

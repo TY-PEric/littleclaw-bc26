@@ -1,0 +1,82 @@
+f62 vs v52_ThisGuy 2026-12-25 00:15, a cloud copy of the bench, fast engine OFF, 124 games, games 1204 s, dumps 18 s, all 1240 s, our exceptions 0, games with no winner 0
+source md5: sm17 7b919813a32f1ae3e44af13f1bc7e015 v221 755943e3e7ef354496c94f6b81ab7f5e
+wins vs v52_ThisGuy: sm17 28/62 | v221 25/62
+
+== how the games ended (ends; CATS-DEAD = all cats dead in peace time, decided on points)
+sm17 TOTAL games 62 won 28 | cats-dead ends 1 (won 1) | our cat damage 111430 | killed by cats: rats 1401 kings 2 | our kings died: by enemies 11 other 29 | cheese handed in 424343
+v221 TOTAL games 62 won 25 | cats-dead ends 3 (won 2) | our cat damage 146490 | killed by cats: rats 934 kings 4 | our kings died: by enemies 11 other 23 | cheese handed in 336856
+
+== cats clawing our kings (catking)
+sm17 TOTAL stretches 114 (15+ rounds long 10), scratches 346 (x20 = 6920 hp), kings died in them 4, bites on the cat: rats 2227 king 812, rats killed by cats near the king 37
+v221 TOTAL stretches 57 (15+ rounds long 5), scratches 211 (x20 = 4220 hp), kings died in them 5, bites on the cat: rats 79 king 531, rats killed by cats near the king 9
+
+== cheese (econ9)
+littleclaw_v23sm17: games 62 | handed in by r200 805 (them 775), r300 1510 (them 1448, 46 games), r500 3543 (them 3010, 31 games)
+  far picks (f) 0.0 a game | rat time r100-500: econ 39% explore 27% build 5% hunt 8% fight 15% other 5%
+littleclaw_v221c: games 62 | handed in by r200 713 (them 782), r300 1393 (them 1543, 43 games), r500 3168 (them 3228, 31 games)
+  far picks (f) 0.0 a game | rat time r100-500: econ 0% explore 0% build 0% hunt 0% fight 0% other 100%
+
+== each game (W or L, round)
+map, our side: sm17 v221
+AceOfSpades          B  W751   W194  
+DefaultLarge         A  W339   L274  
+DefaultMedium        B  L207   L247  
+DefaultSmall         B  L191   W219  
+Meow                 A  L360   L436  
+Nofreecheese         A  L456   L445  
+ZeroDay              B  W1354  L944  
+averyfineline        A  L173   L120  
+cheeseguardians      A  L900   L759  
+clouds               B  L1637  L532  
+corridorofdoomanddespair B  L465   W675  
+dirtfulcat           B  W193   L155  
+evileye              A  L334   L463  
+groveisbeingdesecrated A  L1005  L199  
+hatefullattice       B  W1886  W812  
+jail                 B  L291   L362  
+keepout              A  W972   L1893 
+popthecork           A  L552   L728  
+safelycontained      A  L2000  L1652 
+sittingducks         B  W1446  L919  
+starvation           A  W307   L398  
+sunandmoon           A  W146   W145  
+thunderdome          A  L168   L161  
+tiny                 A  L43    L56   
+toomuchcheese        A  W1016  W347  
+ultimatestarvation   B  L257   W221  
+uneasy_alliance      B  L146   W284  
+wallsofparadis       B  W470   L1252 
+TheHeist             A  W568   W566  
+arrows               A  L711   L384  
+attack_on_cat        B  L603   W617  
+averystrangespace    B  W1964  W2000 
+bed                  A  L279   L245  
+cheesebottles        B  W2000  W2000 
+clockwisdom          B  W712   W827  
+diamond              A  W2000  W434  
+mercifullattice      A  W1895  L1172 
+minimaze             B  W2000  W2000 
+peaceinourtime       A  W579   W558  
+rift                 B  W2000  L2000 
+rose                 A  W1595  L2000 
+uneruesansfin        B  W2000  L2000 
+whatsthecatdoin      B  L310   L607  
+where_are_you        B  W2000  W2000 
+5t4rv4t10n_1337      B  L194   L188  
+EscapeTheNight       A  W835   W767  
+Excavation           B  L241   W204  
+FreeTheCheese        A  L2000  W2000 
+Hike                 B  L455   W547  
+Stash                B  L400   W520  
+canyoudig            A  L305   L181  
+cheesefarm           B  L480   L2000 
+closeup              A  W723   L923  
+dirtpassageway       B  L244   L420  
+externalsustenance   B  W221   W458  
+fullofsecrets        A  W747   W2000 
+knifefight           B  L59    L88   
+mincemeat            A  W361   W453  
+pipes                A  L1861  L2000 
+streetsofnewyork     A  L548   L326  
+trapped              A  L381   L283  
+whereisthecheese     B  L304   L266  
